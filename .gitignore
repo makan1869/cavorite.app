@@ -1,0 +1,25 @@
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+xcuserdata/
+*.xcscmblueprint
+
+# Swift
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Backlog
+.backlog/
+
+# Node
+node_modules/
